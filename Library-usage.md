@@ -21,7 +21,7 @@ The `Configuration Builder` allows to set a few properties for the created insta
 * a specific (global root) **FileSystem** to use,
 * requesting of a **WatchService**,
 * setting a specific **filename comparator** and
-* an instance of a custom implementation of the **`UserNodeConfiguration`** `interface`, which allows for further advanced configuration.
+* an instance of a custom implementation of the **`UserNodeConfiguration`** interface, which allows for further advanced configuration.
 
 ### The UserNodeConfiguration interface
 
